@@ -1,6 +1,6 @@
 # Di lo que importa
 
-[![Di lo que importa](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Di lo que importa](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Esta es una guía gratis para quienes quieren poner a trabajar agentes de IA en 
 
 ## 📖 Guía
 
-Guía completa (gestor, regla 5-4-3, técnico y kit): **https://linnoff88-dev.github.io/
+Guía completa (gestor, regla 5-4-3, técnico y kit): **https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/
 
 ## Qué hay aquí
 

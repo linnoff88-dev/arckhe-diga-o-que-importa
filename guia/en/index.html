@@ -1,23 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Say What Matters — the manager, the IT professional, and the agent</title>
 <meta name="description" content="The manager already knows the hardest part: how the business works. They just need to learn to talk to the agent. The 5-4-3 rule, four new IT roles, and ready-to-copy templates. Free, from ARCKHÉ AI.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/ rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/ rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/ rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/ rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -48,7 +49,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -82,7 +83,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -141,7 +142,7 @@
   .papel h3{font-size:1.02rem} .papel p{font-size:.92rem} .papel .usa{color:var(--amb);font-size:.85rem;margin-top:.4em}
   ol.passos{list-style:none;counter-reset:p;padding:0;margin:0;display:grid;gap:12px}
   ol.passos li{counter-increment:p;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 54px;position:relative;display:flex;flex-direction:column;gap:3px}
-  ol.passos li::before{content:counter(p);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--amb);color:#1a1206;font:800 .95rem/28px Sora;text-align:center}
+  ol.passos li::before{content:counter(p);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--amb);color:#0a0a14;font:800 .95rem/28px Sora;text-align:center}
   ol.passos li span{color:var(--mut);font-size:.92rem}
   .modelos{display:grid;grid-template-columns:1fr 1fr;gap:18px} @media(max-width:820px){.modelos{grid-template-columns:1fr}}
   .grid.g4{grid-template-columns:repeat(4,1fr)} @media(max-width:900px){.grid.g4{grid-template-columns:1fr 1fr}} @media(max-width:540px){.grid.g4{grid-template-columns:1fr}}
@@ -162,7 +163,7 @@
     <a class="sec" href="#gestor">Manager</a><a class="sec" href="#regra">5-4-3 Rule</a><a class="sec" href="#tecnico">IT Professional</a><a class="sec" href="#kit">Kit</a><a class="sec" href="#video">Video</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="../en/">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/diga-o-que-importa" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-diga-o-que-importa" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -173,15 +174,15 @@
       <span class="chip">AI agents · for managers and IT teams</span>
       <h1>Say What <span class="amb">Matters</span></h1>
       <p class="lead">As a manager, you already know the hardest part: how your business works. You just need to learn how to talk to the agent.</p>
-      <div class="cta"><a class="btn" href="#regra">Start with the 5-4-3 rule</a><a class="btn ghost" href="https://github.com/linnoff88-dev/diga-o-que-importa" target="_blank" rel="noopener">View on GitHub</a></div>
+      <div class="cta"><a class="btn" href="#regra">Start with the 5-4-3 rule</a><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-diga-o-que-importa" target="_blank" rel="noopener">View on GitHub</a></div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Banner: Say What Matters — the manager already knows the hardest part; they just need to talk to the agent"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Say What Matters — the manager already knows the hardest part; they just need to talk to the agent"></figure>
   </div>
 </header>
 <section id="resumo" class="resumo"><div class="wrap"><span class="chip">In brief</span><p>This is a free guide for anyone who wants to put AI agents to work in a company. The central idea: the manager already knows the processes, customers, suppliers, and team—that is the hardest part—and only needs to learn how to pass that knowledge to the agent. That is what the 5-4-3 rule is for: five questions, four levels of autonomy, and three test cases. The guide also shows how an IT professional's role changes, from builder to mentor, auditor, trainer, and consultant. It includes ready-to-copy templates and requires no programming.</p></div></section>
 <section id="time"><div class="wrap">
   <span class="chip">The team</span><h2>Three roles, one team</h2><p class="sub">The agent works fast. What it lacks is business context and someone to check its work. That is where the manager and IT professional come in.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Grid banner: the manager, 5 questions, 4 levels, 3 cases, the IT professional, 4 roles" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Grid banner: the manager, 5 questions, 4 levels, 3 cases, the IT professional, 4 roles" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3"><div class="card"><h3>🧭 The manager says what and why</h3><p>Knows the process, customer, supplier, and team. Clearly passes that knowledge to the agent.</p></div><div class="card"><h3>🛠️ The IT professional ensures how</h3><p>Turns the request into instructions, tests them, looks for risks, and proves they work.</p></div><div class="card"><h3>🤖 The agent executes</h3><p>Works at the agreed autonomy level and calls a person when something falls outside the plan.</p></div></div>
 </div></section>
 <section id="gestor"><div class="wrap">
@@ -260,7 +261,7 @@ Tip: write from the end to the beginning. Every exception ends with a person.</p
 5. Limitations: what was not tested
 6. Follow-up proposal (optional)</pre>
       <button class="btn copy" data-alvo="m4">Copy</button></div></div>
-  <h3 style="margin:34px 0 12px">Explore further at ARCKHÉ</h3><div class="grid g4"><a class="card link" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><h3>Agent constitution ↗</h3><p>house rules and difficult cases in a fill-in template</p></a><a class="card link" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><h3>Agent architect's kit ↗</h3><p>seven blocks that become an agent specification</p></a><a class="card link" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><h3>Managing agents on video ↗</h3><p>the complete series on managing agents as a team</p></a><a class="card link" href="https://eventos.ARCKHÉ.pro/prof2030/" target="_blank" rel="noopener"><h3>Professional 2030 ↗</h3><p>training programs for consultants, auditors, mentors, and trainers</p></a></div>
+  <h3 style="margin:34px 0 12px">Explore further at ARCKHÉ</h3><div class="grid g4"><a class="card link" href="https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/ target="_blank" rel="noopener"><h3>Agent constitution ↗</h3><p>house rules and difficult cases in a fill-in template</p></a><a class="card link" href="https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/ target="_blank" rel="noopener"><h3>Agent architect's kit ↗</h3><p>seven blocks that become an agent specification</p></a><a class="card link" href="https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/ target="_blank" rel="noopener"><h3>Managing agents on video ↗</h3><p>the complete series on managing agents as a team</p></a><a class="card link" href="https://eventos.ARCKHÉ.pro/prof2030/" target="_blank" rel="noopener"><h3>Professional 2030 ↗</h3><p>training programs for consultants, auditors, mentors, and trainers</p></a></div>
 </div></section>
 <section id="video"><div class="wrap">
   <span class="chip">Video</span><h2>The 5-4-3 rule on video</h2><p class="sub">The full explainer and a short reel to send to anyone who needs to hear this.</p>
@@ -280,7 +281,7 @@ Tip: write from the end to the beginning. Every exception ends with a person.</p
 <footer>
   <div class="wrap">
     <div class="pill">AI Agents</div><div class="pill">Management</div><div class="pill">Professional 2030</div><div class="pill">Free</div>
-    <p style="margin-top:18px">Say What Matters · open and free guide · <a href="https://github.com/linnoff88-dev/diga-o-que-importa">linnoff88-dev/diga-o-que-importa</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
+    <p style="margin-top:18px">Say What Matters · open and free guide · <a href="https://github.com/linnoff88-dev/arckhe-diga-o-que-importa">linnoff88-dev/diga-o-que-importa</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 <script>

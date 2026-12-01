@@ -1,6 +1,6 @@
 # Say What Matters
 
-[![Say What Matters](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Say What Matters](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ This is a free guide for anyone who wants to put AI agents to work in a company.
 
 ## 📖 Guide
 
-Full guide (manager, 5-4-3 rule, tech and kit): **https://linnoff88-dev.github.io/
+Full guide (manager, 5-4-3 rule, tech and kit): **https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/
 
 ## What is here
 

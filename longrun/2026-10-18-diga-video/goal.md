@@ -9,7 +9,7 @@ nem anedotas do entrevistado na boca do Nei — tudo vira princípio.
 
 ## Pronto quando (comando → saída esperada)
 1. `gh repo view linnoff88-dev/diga-o-que-importa --json visibility -q .visibility` → `PUBLIC`
-2. `curl -s -o /dev/null -w '%{http_code}' https://linnoff88-dev.github.io/ (e /en/ /es/) → `200`
+2. `curl -s -o /dev/null -w '%{http_code}' https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/ (e /en/ /es/) → `200`
 3. `grep -ciE "pocock|nate|hostinger|grill|herk|opus|sonnet" guia/index.html guia/en/index.html guia/es/index.html` → 0 em cada
 4. `ffprobe` do 16:9 → 1920x1080, duraçêo ≥ 120 s; do reel → 1080x1920
 5. yt-pubx: 2 IDs no lives4 (16:9 com thumb; short sem thumb)
