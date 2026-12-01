@@ -1,6 +1,6 @@
 # Diga o que importa
 
-[![Diga o que importa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/guia/)
+[![Diga o que importa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -21,4 +21,4 @@ python3 src/build.py
 ```
 
 ---
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-diga-o-que-importa)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/guia/index.html)
