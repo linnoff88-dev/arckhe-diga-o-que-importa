@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-while ! grep -q FIM ~/projetos/output/explica-diga-o-que-importa/logs/cenas2.log 2>/dev/null; do sleep 15; done
+while ! grep -q FIM ~/projetos/output/explica-arckhe-diga-o-que-importa/logs/cenas2.log 2>/dev/null; do sleep 15; done
 R=~/projetos/diga-o-que-importa; G=~/.claude/skills/projetos-landing-guia/assets/gerar-banner.sh
 SIDES="um gestor de uns 40 anos de camisa azul-clara e uma técnica de TI de óculos, lado a lado, orientando um robô humanoide branco fosco estilo Tesla Optimus, liso, sem rosto de tela"
 true # capa já existe: node ~/.claude/skills/capa-ARCKHÉ/assets/gerar-capa.cjs --repo $R --title "Diga o que importa" --cat "IA na prática" --save-raw $R/guia/assets/hero.png --gerador auto &

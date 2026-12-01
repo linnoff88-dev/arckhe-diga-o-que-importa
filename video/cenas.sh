@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # gera as 9 ilustrações do vídeo v2 (3 por vez)
-G=~/projetos/diga-o-que-importa/video/gerar_img.sh; O=~/projetos/output/explica-diga-o-que-importa
+G=~/projetos/arckhe-diga-o-que-importa/video/gerar_img.sh; O=~/projetos/output/explica-diga-o-que-importa
 run(){ "$G" "$O" "$@"; }
 run 01-capa "Escritório claro de empresa com janela grande. O GESTOR, confiante, em pé no centro, explica algo apontando para um quadro com um fluxo desenhado em ícones; ao lado dele a TÉCNICA de TI segura um tablet e sorri; o ROBÔ, atrás, executa uma tarefa numa bancada. Deixe o terço de cima da imagem com fundo limpo para o título." "O AGENTE TRABALHA DO SEU JEITO" &
 run 02-gestor-sabe "O GESTOR no centro, de braços abertos, cercado por janelas translúcidas flutuantes com ícones simples (engrenagens de um processo, rostos de clientes, um caminhêo de fornecedor, um grupo de pessoas da equipe), todos sem letras; ao lado, o ROBÔ aguarda parado, com a cabeça levemente inclinada, como quem espera instruções." &
