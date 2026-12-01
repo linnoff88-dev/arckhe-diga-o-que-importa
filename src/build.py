@@ -139,7 +139,7 @@ def construir(lang, videos):
   <span class="chip">{esc(tc['chip'])}</span><h2>{esc(tc['h2'])}</h2>
   <div class="two" style="align-items:center;margin-top:18px">{fig(tc['img'], tc['img_alt'])}<p style="color:var(--txt);font-size:1.05rem">{esc(tc['texto'])}</p></div>
   <div class="two" style="margin-top:26px;align-items:start">{fig(tc['img2'], tc['img2_alt'])}<div class="papeis">{papeis}</div></div>
-  <p class="tip" style="margin-top:22px">{esc(tc['prof'])} <a href="https://eventos.ARCKHÉ.pro/prof2030/" target="_blank" rel="noopener">{esc(tc['prof_link'])} ↗</a></p>
+  <p class="tip" style="margin-top:22px">{esc(tc['prof'])} <a href="https://eventos.ARCKHÉ AI/prof2030/" target="_blank" rel="noopener">{esc(tc['prof_link'])} ↗</a></p>
 </div></section>
 <section id="exemplo"><div class="wrap">
   <span class="chip">{esc(ex['chip'])}</span><h2>{esc(ex['h2'])}</h2><p class="sub">{esc(ex['sub'])}</p>
@@ -178,7 +178,7 @@ def construir(lang, videos):
   <span class="clubpro">
     <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ AI" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     {links}
