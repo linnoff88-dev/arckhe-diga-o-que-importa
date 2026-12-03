@@ -19,5 +19,5 @@
 - lives1: v1 16:9 2jt_aP0wpPQ · v2 16:9 nUSIuuwwpYk · v2 reel _ybdWtprQJU. lives4: v2 16:9 c4X1AQr7c04 · v2 reel J-ohqu_8V7o. (v1 também no lives7 dJBK9BDy8NI.)
 - Bot v3: v2 16:9 720p msg 1619, reel v2 msg 1620. ARCKHÉytbot msg 2372 (links).
 - Release video-v1.0.0 (v2 16:9, reel, v1) + src/videos.json, push 38ca08c.
-- Portal 75756f0 (projeto + 3 vídeos no quadro + videos.ts), ARCKHÉbuscas 3a2d8a5, ARCKHÉpro 0fc3e45.
+- Portal 75756f0 (projeto + 3 vídeos no quadro + videos.ts), ARCKHÉbuscas 3a2d8a5, ARCKHÉ AI 0fc3e45.
 - Telegram ARCKHÉ.NCIA tópico https://t.me/c/2414677686/1109 (v1+v2 num post), MENU msg 1129.
