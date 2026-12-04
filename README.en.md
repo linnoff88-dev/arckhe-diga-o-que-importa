@@ -1,6 +1,6 @@
 # Say What Matters
 
-[![Say What Matters](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/
+[![Say What Matters](https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/guia/)](https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

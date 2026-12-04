@@ -1,6 +1,6 @@
 # Di lo que importa
 
-[![Di lo que importa](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/
+[![Di lo que importa](https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/guia/)](https://linnoff88-dev.github.io/arckhe-diga-o-que-importa/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
